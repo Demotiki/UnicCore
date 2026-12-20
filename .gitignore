@@ -1,5 +1,6 @@
-config\personal_data.json
-config\config.json
+config/personal_data.json
+config/config.json
+
 .venv/
 __pycache__/
 *.pyc
