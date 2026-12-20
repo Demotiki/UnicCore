@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16
+    container_name: uniccore-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: uniccore
+      POSTGRES_USER: uniccore
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+    ports:
+      - "127.0.0.1:5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
