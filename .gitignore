@@ -1,0 +1,8 @@
+config\personal_data.json
+config\config.json
+.venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
