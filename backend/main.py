@@ -2,8 +2,11 @@ from fastapi import FastAPI
 from sqlalchemy import text
 
 from backend.database.connection import engine
+from backend.routers.auth import router as auth_router
 
 app = FastAPI(title="UnicCore")
+
+app.include_router(auth_router)
 
 @app.get("/health")
 def health_check():
